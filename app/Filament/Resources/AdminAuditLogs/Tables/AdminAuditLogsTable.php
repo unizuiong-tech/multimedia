@@ -14,10 +14,10 @@ class AdminAuditLogsTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('admin_id')->sortable(),
-                TextColumn::make('client_ip'),
-                TextColumn::make('created_at')->dateTime()->sortable(),
+                TextColumn::make('id')->label('日志ID')->sortable(),
+                TextColumn::make('admin_id')->label('操作管理员')->sortable(),
+                TextColumn::make('client_ip')->label('操作来源IP'),
+                TextColumn::make('created_at')->label('操作时间')->dateTime()->sortable(),
             ])
             ->filters([
                 //

@@ -14,10 +14,10 @@ class VideoChapterExtsTable
     {
         return $table
             ->columns([
-                TextColumn::make('chapter_id')->sortable(),
-                TextColumn::make('duration_sec')->sortable(),
-                TextColumn::make('transcode_status')->sortable(),
-                TextColumn::make('m3u8_path')->searchable(),
+                TextColumn::make('chapter_id')->label('章节')->sortable(),
+                TextColumn::make('duration_sec')->label('视频时长(秒)')->sortable(),
+                TextColumn::make('transcode_status')->label('转码状态')->sortable(),
+                TextColumn::make('m3u8_path')->label('当前m3u8路径')->searchable(),
             ])
             ->filters([
                 //

@@ -12,11 +12,14 @@ class TagAliasForm
         return $schema
             ->components([
                 TextInput::make('group_code')
+                    ->label('所属分组')
                     ->required()
                     ->default('general'),
                 TextInput::make('alias_name')
+                    ->label('同义词/别名')
                     ->required(),
                 TextInput::make('canonical_tag_id')
+                    ->label('归并到的标准主标签')
                     ->required()
                     ->numeric(),
             ]);

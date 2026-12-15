@@ -12,9 +12,9 @@ class AdminAuditLogForm
     {
         return $schema
             ->components([
-                TextInput::make('admin_id')->numeric()->default(0),
-                TextInput::make('client_ip')->default(''),
-                Textarea::make('detail_summary')->default('')->columnSpanFull(),
+                TextInput::make('admin_id')->label('操作管理员')->numeric()->default(0),
+                TextInput::make('client_ip')->label('操作来源IP')->default(''),
+                Textarea::make('detail_summary')->label('操作摘要或字段变更说明')->default('')->columnSpanFull(),
             ]);
     }
 }

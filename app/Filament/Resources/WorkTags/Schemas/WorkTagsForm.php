@@ -12,9 +12,11 @@ class WorkTagsForm
         return $schema
             ->components([
                 TextInput::make('work_id')
+                    ->label('作品')
                     ->required()
                     ->numeric(),
                 TextInput::make('tag_id')
+                    ->label('标准标签')
                     ->required()
                     ->numeric(),
             ]);

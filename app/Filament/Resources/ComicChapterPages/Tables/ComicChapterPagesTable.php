@@ -14,10 +14,10 @@ class ComicChapterPagesTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('chapter_id')->sortable(),
-                TextColumn::make('page_no')->sortable(),
-                TextColumn::make('mime_type'),
+                TextColumn::make('id')->label('单页ID')->sortable(),
+                TextColumn::make('chapter_id')->label('章节')->sortable(),
+                TextColumn::make('page_no')->label('页码')->sortable(),
+                TextColumn::make('mime_type')->label('图片MIME类型'),
             ])
             ->filters([
                 //

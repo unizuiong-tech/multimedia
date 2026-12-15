@@ -14,10 +14,10 @@ class CollectionsTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('title')->searchable()->sortable(),
-                TextColumn::make('content_type'),
-                TextColumn::make('publish_status')->sortable(),
+                TextColumn::make('id')->label('合集ID')->sortable(),
+                TextColumn::make('title')->label('合集标题')->searchable()->sortable(),
+                TextColumn::make('content_type')->label('合集类型'),
+                TextColumn::make('publish_status')->label('状态')->sortable(),
             ])
             ->filters([
                 //

@@ -12,10 +12,10 @@ class NovelChapterExtForm
     {
         return $schema
             ->components([
-                TextInput::make('chapter_id')->required()->numeric(),
-                TextInput::make('word_count')->numeric()->default(0),
-                TextInput::make('content_path')->default(''),
-                Textarea::make('content_text')->columnSpanFull(),
+                TextInput::make('chapter_id')->label('章节')->required()->numeric(),
+                TextInput::make('word_count')->label('本章字数')->numeric()->default(0),
+                TextInput::make('content_path')->label('当前正文文件路径')->default(''),
+                Textarea::make('content_text')->label('正文内容')->columnSpanFull(),
             ]);
     }
 }

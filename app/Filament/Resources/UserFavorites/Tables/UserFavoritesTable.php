@@ -14,10 +14,10 @@ class UserFavoritesTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('user_id')->sortable(),
-                TextColumn::make('work_id')->sortable(),
-                TextColumn::make('content_type'),
+                TextColumn::make('id')->label('收藏ID')->sortable(),
+                TextColumn::make('user_id')->label('用户')->sortable(),
+                TextColumn::make('work_id')->label('作品')->sortable(),
+                TextColumn::make('content_type')->label('内容类型'),
             ])
             ->filters([
                 //

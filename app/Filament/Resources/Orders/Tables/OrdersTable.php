@@ -14,12 +14,12 @@ class OrdersTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('order_no')->searchable()->sortable(),
-                TextColumn::make('user_id')->sortable(),
-                TextColumn::make('order_type'),
-                TextColumn::make('amount')->sortable(),
-                TextColumn::make('pay_status')->sortable(),
+                TextColumn::make('id')->label('订单ID')->sortable(),
+                TextColumn::make('order_no')->label('业务订单号')->searchable()->sortable(),
+                TextColumn::make('user_id')->label('用户')->sortable(),
+                TextColumn::make('order_type')->label('订单类型'),
+                TextColumn::make('amount')->label('金额/书币数量')->sortable(),
+                TextColumn::make('pay_status')->label('支付状态')->sortable(),
             ])
             ->filters([
                 //

@@ -14,11 +14,11 @@ class CollectionItemsTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('collection_id')->sortable(),
-                TextColumn::make('item_type'),
-                TextColumn::make('work_id')->sortable(),
-                TextColumn::make('sort_order')->sortable(),
+                TextColumn::make('id')->label('合集条目ID')->sortable(),
+                TextColumn::make('collection_id')->label('合集')->sortable(),
+                TextColumn::make('item_type')->label('条目类型'),
+                TextColumn::make('work_id')->label('关联作品')->sortable(),
+                TextColumn::make('sort_order')->label('合集内排序')->sortable(),
             ])
             ->filters([
                 //

@@ -14,11 +14,11 @@ class UserChapterUnlocksTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('user_id')->sortable(),
-                TextColumn::make('chapter_id')->sortable(),
-                TextColumn::make('unlock_source'),
-                TextColumn::make('paid_amount')->sortable(),
+                TextColumn::make('id')->label('解锁记录ID')->sortable(),
+                TextColumn::make('user_id')->label('用户')->sortable(),
+                TextColumn::make('chapter_id')->label('章节/单视频')->sortable(),
+                TextColumn::make('unlock_source')->label('解锁来源'),
+                TextColumn::make('paid_amount')->label('实际消耗书币/金额')->sortable(),
             ])
             ->filters([
                 //

@@ -11,9 +11,9 @@ class ComicChapterExtForm
     {
         return $schema
             ->components([
-                TextInput::make('chapter_id')->required()->numeric(),
-                TextInput::make('reading_mode')->required()->default('vertical'),
-                TextInput::make('page_count')->numeric()->default(0),
+                TextInput::make('chapter_id')->label('章节')->required()->numeric(),
+                TextInput::make('reading_mode')->label('阅读方向')->required()->default('vertical'),
+                TextInput::make('page_count')->label('本章总页数')->numeric()->default(0),
             ]);
     }
 }

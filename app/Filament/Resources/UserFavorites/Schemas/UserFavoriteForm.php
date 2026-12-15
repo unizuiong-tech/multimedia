@@ -11,9 +11,9 @@ class UserFavoriteForm
     {
         return $schema
             ->components([
-                TextInput::make('user_id')->required()->numeric(),
-                TextInput::make('work_id')->required()->numeric(),
-                TextInput::make('content_type')->required(),
+                TextInput::make('user_id')->label('用户')->required()->numeric(),
+                TextInput::make('work_id')->label('作品')->required()->numeric(),
+                TextInput::make('content_type')->label('内容类型')->required(),
             ]);
     }
 }

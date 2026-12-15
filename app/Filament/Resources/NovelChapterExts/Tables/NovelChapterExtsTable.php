@@ -14,9 +14,9 @@ class NovelChapterExtsTable
     {
         return $table
             ->columns([
-                TextColumn::make('chapter_id')->sortable(),
-                TextColumn::make('word_count')->sortable(),
-                TextColumn::make('content_path')->searchable(),
+                TextColumn::make('chapter_id')->label('章节')->sortable(),
+                TextColumn::make('word_count')->label('本章字数')->sortable(),
+                TextColumn::make('content_path')->label('当前正文文件路径')->searchable(),
             ])
             ->filters([
                 //

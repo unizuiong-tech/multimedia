@@ -14,11 +14,11 @@ class ChaptersTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('work_id')->sortable(),
-                TextColumn::make('title')->searchable()->sortable(),
-                TextColumn::make('chapter_status')->sortable(),
-                TextColumn::make('sort_order')->sortable(),
+                TextColumn::make('id')->label('章节ID')->sortable(),
+                TextColumn::make('work_id')->label('所属作品')->sortable(),
+                TextColumn::make('title')->label('章节/分集标题')->searchable()->sortable(),
+                TextColumn::make('chapter_status')->label('章节状态')->sortable(),
+                TextColumn::make('sort_order')->label('排序号')->sortable(),
             ])
             ->filters([
                 //

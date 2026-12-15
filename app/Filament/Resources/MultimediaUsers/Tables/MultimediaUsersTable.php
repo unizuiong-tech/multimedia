@@ -14,10 +14,10 @@ class MultimediaUsersTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('nickname')->searchable()->sortable(),
-                TextColumn::make('coin_balance')->sortable(),
-                TextColumn::make('account_status')->sortable(),
+                TextColumn::make('id')->label('用户ID')->sortable(),
+                TextColumn::make('nickname')->label('用户昵称')->searchable()->sortable(),
+                TextColumn::make('coin_balance')->label('书币/积分余额')->sortable(),
+                TextColumn::make('account_status')->label('账号状态')->sortable(),
             ])
             ->filters([
                 //

@@ -14,9 +14,9 @@ class ComicChapterExtsTable
     {
         return $table
             ->columns([
-                TextColumn::make('chapter_id')->sortable(),
-                TextColumn::make('reading_mode'),
-                TextColumn::make('page_count')->sortable(),
+                TextColumn::make('chapter_id')->label('章节')->sortable(),
+                TextColumn::make('reading_mode')->label('阅读方向'),
+                TextColumn::make('page_count')->label('本章总页数')->sortable(),
             ])
             ->filters([
                 //

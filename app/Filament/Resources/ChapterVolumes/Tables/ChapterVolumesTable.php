@@ -14,10 +14,10 @@ class ChapterVolumesTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('work_id')->sortable(),
-                TextColumn::make('title')->searchable()->sortable(),
-                TextColumn::make('sort_order')->sortable(),
+                TextColumn::make('id')->label('分卷ID')->sortable(),
+                TextColumn::make('work_id')->label('所属作品')->sortable(),
+                TextColumn::make('title')->label('分卷/分季标题')->searchable()->sortable(),
+                TextColumn::make('sort_order')->label('分卷排序')->sortable(),
             ])
             ->filters([
                 //

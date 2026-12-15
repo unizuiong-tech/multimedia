@@ -14,11 +14,11 @@ class UserReadHistoriesTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('user_id')->sortable(),
-                TextColumn::make('work_id')->sortable(),
-                TextColumn::make('chapter_id')->sortable(),
-                TextColumn::make('progress_value')->sortable(),
+                TextColumn::make('id')->label('历史记录ID')->sortable(),
+                TextColumn::make('user_id')->label('用户')->sortable(),
+                TextColumn::make('work_id')->label('作品')->sortable(),
+                TextColumn::make('chapter_id')->label('最后观看/阅读章节')->sortable(),
+                TextColumn::make('progress_value')->label('进度值')->sortable(),
             ])
             ->filters([
                 //

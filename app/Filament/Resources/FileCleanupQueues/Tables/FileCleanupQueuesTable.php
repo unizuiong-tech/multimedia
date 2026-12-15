@@ -14,10 +14,10 @@ class FileCleanupQueuesTable
     {
         return $table
             ->columns([
-                TextColumn::make('id')->sortable(),
-                TextColumn::make('file_path')->searchable(),
-                TextColumn::make('cleanup_status')->sortable(),
-                TextColumn::make('delete_after_at')->dateTime()->sortable(),
+                TextColumn::make('id')->label('清理任务ID')->sortable(),
+                TextColumn::make('file_path')->label('待清理文件路径')->searchable(),
+                TextColumn::make('cleanup_status')->label('处理状态')->sortable(),
+                TextColumn::make('delete_after_at')->label('允许执行物理删除时间')->dateTime()->sortable(),
             ])
             ->filters([
                 //
