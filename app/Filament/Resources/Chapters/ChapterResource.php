@@ -22,6 +22,7 @@ class ChapterResource extends Resource
 
     protected static ?string $navigationLabel = '章节 / 分集';
     protected static string|\UnitEnum|null $navigationGroup = '作品内容';
+    protected static ?int $navigationSort = 3;
     protected static ?string $modelLabel = '章节 / 分集';
     protected static ?string $pluralModelLabel = '章节 / 分集';
     protected static ?string $breadcrumb = '章节 / 分集';

@@ -22,6 +22,7 @@ class ComicChapterPageResource extends Resource
 
     protected static ?string $navigationLabel = '漫画单页';
     protected static string|\UnitEnum|null $navigationGroup = '作品内容';
+    protected static ?int $navigationSort = 6;
     protected static ?string $modelLabel = '漫画单页';
     protected static ?string $pluralModelLabel = '漫画单页';
     protected static ?string $breadcrumb = '漫画单页';

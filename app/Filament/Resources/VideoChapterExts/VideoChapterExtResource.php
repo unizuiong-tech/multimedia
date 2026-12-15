@@ -22,6 +22,7 @@ class VideoChapterExtResource extends Resource
 
     protected static ?string $navigationLabel = '视频分集';
     protected static string|\UnitEnum|null $navigationGroup = '作品内容';
+    protected static ?int $navigationSort = 4;
     protected static ?string $modelLabel = '视频分集';
     protected static ?string $pluralModelLabel = '视频分集';
     protected static ?string $breadcrumb = '视频分集';

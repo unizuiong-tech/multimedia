@@ -22,6 +22,7 @@ class WorkResource extends Resource
 
     protected static ?string $navigationLabel = '作品';
     protected static string|\UnitEnum|null $navigationGroup = '作品内容';
+    protected static ?int $navigationSort = 1;
     protected static ?string $modelLabel = '作品';
     protected static ?string $pluralModelLabel = '作品';
     protected static ?string $breadcrumb = '作品';
