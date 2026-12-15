@@ -20,6 +20,8 @@ class UserReadHistoryResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = '用户浏览阅读进度';
+
     public static function form(Schema $schema): Schema
     {
         return UserReadHistoryForm::configure($schema);

@@ -20,6 +20,8 @@ class AdminAuditLogResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = '后台操作日志';
+
     public static function form(Schema $schema): Schema
     {
         return AdminAuditLogForm::configure($schema);

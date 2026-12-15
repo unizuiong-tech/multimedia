@@ -20,6 +20,8 @@ class UserChapterUnlockResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = '用户章节解锁';
+
     public static function form(Schema $schema): Schema
     {
         return UserChapterUnlockForm::configure($schema);

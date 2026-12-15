@@ -20,6 +20,8 @@ class CollectionItemResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = '合集明细';
+
     public static function form(Schema $schema): Schema
     {
         return CollectionItemForm::configure($schema);

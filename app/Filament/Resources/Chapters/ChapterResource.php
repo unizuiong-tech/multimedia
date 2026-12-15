@@ -20,6 +20,8 @@ class ChapterResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = '章节 / 分集';
+
     public static function form(Schema $schema): Schema
     {
         return ChapterForm::configure($schema);

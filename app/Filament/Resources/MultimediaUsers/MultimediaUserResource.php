@@ -20,6 +20,8 @@ class MultimediaUserResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = '用户';
+
     public static function form(Schema $schema): Schema
     {
         return MultimediaUserForm::configure($schema);

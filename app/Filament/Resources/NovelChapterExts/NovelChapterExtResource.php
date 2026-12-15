@@ -20,6 +20,8 @@ class NovelChapterExtResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = '小说章节';
+
     public static function form(Schema $schema): Schema
     {
         return NovelChapterExtForm::configure($schema);

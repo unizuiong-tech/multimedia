@@ -20,6 +20,8 @@ class TagAliasResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = '标签同义词映射';
+
     protected static ?string $recordTitleAttribute = '标签别名';
 
     public static function form(Schema $schema): Schema

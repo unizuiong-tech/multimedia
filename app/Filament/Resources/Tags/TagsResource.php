@@ -20,6 +20,8 @@ class TagsResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = '标签字典';
+
     protected static ?string $recordTitleAttribute = '标签';
 
     public static function form(Schema $schema): Schema

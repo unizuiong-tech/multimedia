@@ -20,6 +20,8 @@ class FileCleanupQueueResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
+    protected static ?string $navigationLabel = '待清理文件';
+
     public static function form(Schema $schema): Schema
     {
         return FileCleanupQueueForm::configure($schema);
