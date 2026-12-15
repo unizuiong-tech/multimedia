@@ -21,6 +21,7 @@ class TagAliasResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '标签同义词映射';
+    protected static string|\UnitEnum|null $navigationGroup = '标签管理';
     protected static ?string $modelLabel = '标签同义词';
     protected static ?string $pluralModelLabel = '标签同义词映射';
     protected static ?string $breadcrumb = '标签同义词映射';

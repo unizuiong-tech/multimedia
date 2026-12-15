@@ -21,6 +21,7 @@ class CollectionItemResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '合集明细';
+    protected static string|\UnitEnum|null $navigationGroup = '合集管理';
     protected static ?string $modelLabel = '合集明细';
     protected static ?string $pluralModelLabel = '合集明细';
     protected static ?string $breadcrumb = '合集明细';

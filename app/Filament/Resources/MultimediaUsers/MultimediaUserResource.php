@@ -21,6 +21,7 @@ class MultimediaUserResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '用户';
+    protected static string|\UnitEnum|null $navigationGroup = '用户与订单';
     protected static ?string $modelLabel = '用户';
     protected static ?string $pluralModelLabel = '用户';
     protected static ?string $breadcrumb = '用户';

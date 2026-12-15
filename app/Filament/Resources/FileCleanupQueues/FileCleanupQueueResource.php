@@ -21,6 +21,7 @@ class FileCleanupQueueResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '待清理文件';
+    protected static string|\UnitEnum|null $navigationGroup = '系统管理';
     protected static ?string $modelLabel = '待清理文件';
     protected static ?string $pluralModelLabel = '待清理文件';
     protected static ?string $breadcrumb = '待清理文件';

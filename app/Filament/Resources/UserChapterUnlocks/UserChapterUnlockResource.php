@@ -21,6 +21,7 @@ class UserChapterUnlockResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '用户章节解锁';
+    protected static string|\UnitEnum|null $navigationGroup = '用户与订单';
     protected static ?string $modelLabel = '章节解锁记录';
     protected static ?string $pluralModelLabel = '用户章节解锁';
     protected static ?string $breadcrumb = '用户章节解锁';
