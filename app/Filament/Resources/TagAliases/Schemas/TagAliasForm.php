@@ -12,10 +12,6 @@ class TagAliasForm
     {
         return $schema
             ->components([
-                TextInput::make('group_code')
-                    ->label('所属分组')
-                    ->required()
-                    ->default('general'),
                 TextInput::make('alias_name')
                     ->label('同义词/别名')
                     ->required(),

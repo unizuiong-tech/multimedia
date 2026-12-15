@@ -16,7 +16,7 @@ class TagAliasesTable
     {
         return $table
             ->columns([
-                TextColumn::make('group_code')
+                TextColumn::make('canonicalTag.group_code')
                     ->label('所属分组')
                     ->searchable(),
                 TextColumn::make('alias_name')

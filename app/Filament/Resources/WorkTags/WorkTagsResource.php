@@ -18,7 +18,7 @@ class WorkTagsResource extends Resource
 {
     protected static ?string $model = WorkTags::class;
 
-
+    // protected static bool $shouldRegisterNavigation = false;
     protected static ?string $navigationLabel = '作品标签关联';
     protected static string|\UnitEnum|null $navigationGroup = '标签管理';
     protected static ?int $navigationSort = 3;

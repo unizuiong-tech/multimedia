@@ -12,6 +12,15 @@ class TagAlias extends Model
 {
     use SoftDeletes;
 
+    protected static function booted(): void
+    {
+        static::saving(function (TagAlias $tagAlias): void {
+            if ($tagAlias->canonical_tag_id) {
+                $tagAlias->group_code = Tags::find($tagAlias->canonical_tag_id)?->group_code;
+            }
+        });
+    }
+
     public function canonicalTag(): BelongsTo
     {
         return $this->belongsTo(Tags::class, 'canonical_tag_id');
