@@ -7,6 +7,8 @@ use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Tables\Table;
 use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Filters\SelectFilter;
+use Filament\Tables\Filters\TrashedFilter;
 
 class WorksTable
 {
@@ -22,7 +24,24 @@ class WorksTable
                 TextColumn::make('updated_at')->label('更新时间')->dateTime()->sortable(),
             ])
             ->filters([
-                //
+                SelectFilter::make('content_type')
+                    ->label('内容类型')
+                    ->options([
+                        'video' => '视频',
+                        'comic' => '漫画',
+                        'novel' => '小说',
+                        'tv_series' => '电视剧',
+                        'short_drama' => '短剧',
+                    ]),
+                SelectFilter::make('publish_status')
+                    ->label('发布状态')
+                    ->options([
+                        0 => '草稿',
+                        1 => '连载中',
+                        2 => '已完结',
+                        3 => '已下架',
+                    ]),
+                TrashedFilter::make()->label('删除状态'),
             ])
             ->recordActions([
                 EditAction::make(),

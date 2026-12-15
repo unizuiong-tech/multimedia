@@ -7,6 +7,8 @@ use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
+use Filament\Tables\Filters\SelectFilter;
+use Filament\Tables\Filters\TrashedFilter;
 
 class TagAliasesTable
 {
@@ -41,7 +43,15 @@ class TagAliasesTable
                     ->toggleable(isToggledHiddenByDefault: true),
             ])
             ->filters([
-                //
+                SelectFilter::make('group_code')
+                    ->label('所属分组')
+                    ->options([
+                        'general' => '通用',
+                        'genre' => '题材',
+                        'mood' => '看点',
+                        'region' => '地区',
+                    ]),
+                TrashedFilter::make()->label('删除状态'),
             ])
             ->recordActions([
                 EditAction::make(),

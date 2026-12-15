@@ -7,6 +7,8 @@ use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Tables\Table;
 use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Filters\SelectFilter;
+use Filament\Tables\Filters\TrashedFilter;
 
 class MultimediaUsersTable
 {
@@ -20,7 +22,13 @@ class MultimediaUsersTable
                 TextColumn::make('account_status')->label('账号状态')->sortable(),
             ])
             ->filters([
-                //
+                SelectFilter::make('account_status')
+                    ->label('账号状态')
+                    ->options([
+                        1 => '正常',
+                        2 => '封禁',
+                    ]),
+                TrashedFilter::make()->label('删除状态'),
             ])
             ->recordActions([
                 EditAction::make(),

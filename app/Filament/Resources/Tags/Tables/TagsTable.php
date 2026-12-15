@@ -59,9 +59,15 @@ class TagsTable
                 ->toggleable(isToggledHiddenByDefault: true),
         ])
         ->filters([
-            // TrashedFilter::make(),
-            // 示例：按 group_code 快捷筛选（若编码固定可枚举）
-            // SelectFilter::make('group_code')->options([...]),
+            SelectFilter::make('group_code')
+                ->label('标签分组')
+                ->options([
+                    'general' => '通用',
+                    'genre' => '题材',
+                    'mood' => '看点',
+                    'region' => '地区',
+                ]),
+            TrashedFilter::make()->label('删除状态'),
         ])
         ->recordActions([
             EditAction::make(),
