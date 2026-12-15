@@ -28,6 +28,13 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
+            ->navigationGroups([
+                '用户与订单',
+                '作品内容',
+                '合集管理',
+                '标签管理',
+                '系统管理',
+            ])
             ->colors([
                 'primary' => Color::Amber,
             ])
