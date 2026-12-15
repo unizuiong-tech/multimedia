@@ -18,7 +18,6 @@ class OrderResource extends Resource
 {
     protected static ?string $model = Order::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '订单';
     protected static string|\UnitEnum|null $navigationGroup = '用户与订单';

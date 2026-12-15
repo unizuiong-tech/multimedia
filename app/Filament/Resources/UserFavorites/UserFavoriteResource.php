@@ -18,7 +18,6 @@ class UserFavoriteResource extends Resource
 {
     protected static ?string $model = UserFavorite::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '用户收藏';
     protected static string|\UnitEnum|null $navigationGroup = '用户与订单';

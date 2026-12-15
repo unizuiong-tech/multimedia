@@ -18,7 +18,6 @@ class CollectionResource extends Resource
 {
     protected static ?string $model = Collection::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '合集';
     protected static string|\UnitEnum|null $navigationGroup = '合集管理';

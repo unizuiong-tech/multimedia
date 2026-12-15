@@ -18,7 +18,6 @@ class UserChapterUnlockResource extends Resource
 {
     protected static ?string $model = UserChapterUnlock::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '用户章节解锁';
     protected static string|\UnitEnum|null $navigationGroup = '用户与订单';

@@ -18,7 +18,6 @@ class NovelChapterExtResource extends Resource
 {
     protected static ?string $model = NovelChapterExt::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '小说章节';
     protected static string|\UnitEnum|null $navigationGroup = '作品内容';

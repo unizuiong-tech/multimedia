@@ -6,10 +6,12 @@ use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
 use Filament\Http\Middleware\DispatchServingFilamentEvent;
+use Filament\Navigation\NavigationGroup;
 use Filament\Pages\Dashboard;
 use Filament\Panel;
 use Filament\PanelProvider;
 use Filament\Support\Colors\Color;
+use Filament\Support\Icons\Heroicon;
 use Filament\Widgets\AccountWidget;
 use Filament\Widgets\FilamentInfoWidget;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
@@ -29,11 +31,11 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->login()
             ->navigationGroups([
-                '用户与订单',
-                '作品内容',
-                '合集管理',
-                '标签管理',
-                '系统管理',
+                NavigationGroup::make('作品内容')->icon(Heroicon::OutlinedFilm),
+                NavigationGroup::make('标签管理')->icon(Heroicon::OutlinedTag),
+                NavigationGroup::make('合集管理')->icon(Heroicon::OutlinedRectangleStack),
+                NavigationGroup::make('用户与订单')->icon(Heroicon::OutlinedUserGroup),
+                NavigationGroup::make('系统管理')->icon(Heroicon::OutlinedCog6Tooth),
             ])
             ->colors([
                 'primary' => Color::Amber,

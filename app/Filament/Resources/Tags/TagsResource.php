@@ -18,7 +18,6 @@ class TagsResource extends Resource
 {
     protected static ?string $model = Tags::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '标签字典';
     protected static string|\UnitEnum|null $navigationGroup = '标签管理';

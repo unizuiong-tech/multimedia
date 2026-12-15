@@ -18,7 +18,6 @@ class UserReadHistoryResource extends Resource
 {
     protected static ?string $model = UserReadHistory::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '用户浏览阅读进度';
     protected static string|\UnitEnum|null $navigationGroup = '用户与订单';

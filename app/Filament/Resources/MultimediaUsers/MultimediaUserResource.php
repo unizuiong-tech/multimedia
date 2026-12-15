@@ -18,7 +18,6 @@ class MultimediaUserResource extends Resource
 {
     protected static ?string $model = MultimediaUser::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '用户';
     protected static string|\UnitEnum|null $navigationGroup = '用户与订单';

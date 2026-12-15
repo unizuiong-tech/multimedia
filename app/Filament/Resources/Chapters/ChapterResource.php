@@ -18,7 +18,6 @@ class ChapterResource extends Resource
 {
     protected static ?string $model = Chapter::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '章节 / 分集';
     protected static string|\UnitEnum|null $navigationGroup = '作品内容';

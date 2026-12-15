@@ -18,7 +18,6 @@ class ComicChapterExtResource extends Resource
 {
     protected static ?string $model = ComicChapterExt::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '漫画章节';
     protected static string|\UnitEnum|null $navigationGroup = '作品内容';

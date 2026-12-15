@@ -18,7 +18,6 @@ class AdminAuditLogResource extends Resource
 {
     protected static ?string $model = AdminAuditLog::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '后台操作日志';
     protected static string|\UnitEnum|null $navigationGroup = '系统管理';

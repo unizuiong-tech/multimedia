@@ -18,7 +18,6 @@ class WorkTagsResource extends Resource
 {
     protected static ?string $model = WorkTags::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '作品标签关联';
     protected static string|\UnitEnum|null $navigationGroup = '标签管理';

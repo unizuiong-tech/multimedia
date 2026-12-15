@@ -18,7 +18,6 @@ class WorkResource extends Resource
 {
     protected static ?string $model = Work::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '作品';
     protected static string|\UnitEnum|null $navigationGroup = '作品内容';
