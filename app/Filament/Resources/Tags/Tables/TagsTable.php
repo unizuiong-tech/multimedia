@@ -12,7 +12,6 @@ use Filament\Actions\RestoreAction;
 use Filament\Actions\RestoreBulkAction;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
-use Filament\Tables\Filters\TrashedFilter;
 use Filament\Tables\Table;
 
 class TagsTable
@@ -72,7 +71,6 @@ class TagsTable
                     'mood' => '看点',
                     'region' => '地区',
                 ]),
-            TrashedFilter::make()->label('删除状态'),
         ])
         ->recordActions([
             EditAction::make(),

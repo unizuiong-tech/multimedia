@@ -7,7 +7,6 @@ use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Tables\Table;
 use Filament\Tables\Filters\SelectFilter;
-use Filament\Tables\Filters\TrashedFilter;
 use Filament\Tables\Columns\TextColumn;
 
 class ComicChapterExtsTable
@@ -28,7 +27,6 @@ class ComicChapterExtsTable
                         'ltr' => '从左到右',
                         'rtl' => '从右到左',
                     ]),
-                TrashedFilter::make()->label('删除状态'),
             ])
             ->recordActions([
                 EditAction::make(),

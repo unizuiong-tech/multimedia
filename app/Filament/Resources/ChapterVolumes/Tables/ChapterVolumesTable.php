@@ -6,7 +6,6 @@ use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Tables\Table;
-use Filament\Tables\Filters\TrashedFilter;
 use Filament\Tables\Columns\TextColumn;
 
 class ChapterVolumesTable
@@ -21,7 +20,6 @@ class ChapterVolumesTable
                 TextColumn::make('sort_order')->label('分卷排序')->sortable(),
             ])
             ->filters([
-                TrashedFilter::make()->label('删除状态'),
             ])
             ->recordActions([
                 EditAction::make(),

@@ -8,7 +8,6 @@ use Filament\Actions\EditAction;
 use Filament\Tables\Table;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
-use Filament\Tables\Filters\TrashedFilter;
 
 class WorksTable
 {
@@ -41,7 +40,6 @@ class WorksTable
                         2 => '已完结',
                         3 => '已下架',
                     ]),
-                TrashedFilter::make()->label('删除状态'),
             ])
             ->recordActions([
                 EditAction::make(),

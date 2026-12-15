@@ -6,7 +6,6 @@ use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Tables\Table;
-use Filament\Tables\Filters\TrashedFilter;
 use Filament\Tables\Columns\TextColumn;
 
 class NovelChapterExtsTable
@@ -20,7 +19,6 @@ class NovelChapterExtsTable
                 TextColumn::make('content_path')->label('当前正文文件路径')->searchable(),
             ])
             ->filters([
-                TrashedFilter::make()->label('删除状态'),
             ])
             ->recordActions([
                 EditAction::make(),

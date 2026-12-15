@@ -8,7 +8,6 @@ use Filament\Actions\EditAction;
 use Filament\Tables\Table;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
-use Filament\Tables\Filters\TrashedFilter;
 
 class UserChapterUnlocksTable
 {
@@ -40,7 +39,6 @@ class UserChapterUnlocksTable
                         'gift' => '赠送',
                         'promo' => '活动',
                     ]),
-                TrashedFilter::make()->label('删除状态'),
             ])
             ->recordActions([
                 EditAction::make(),

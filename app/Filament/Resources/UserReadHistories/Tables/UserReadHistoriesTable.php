@@ -8,7 +8,6 @@ use Filament\Actions\EditAction;
 use Filament\Tables\Table;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
-use Filament\Tables\Filters\TrashedFilter;
 
 class UserReadHistoriesTable
 {
@@ -40,7 +39,6 @@ class UserReadHistoriesTable
                         'char' => '字符',
                         'pct' => '百分比',
                     ]),
-                TrashedFilter::make()->label('删除状态'),
             ])
             ->recordActions([
                 EditAction::make(),
