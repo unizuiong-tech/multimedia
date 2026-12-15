@@ -11,7 +11,6 @@ use App\Models\UserReadHistory;
 use BackedEnum;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
-use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
 
 class UserReadHistoryResource extends Resource

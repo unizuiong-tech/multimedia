@@ -11,7 +11,6 @@ use App\Models\WorkTags;
 use BackedEnum;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
-use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
 
 class WorkTagsResource extends Resource
@@ -36,13 +35,6 @@ class WorkTagsResource extends Resource
     public static function table(Table $table): Table
     {
         return WorkTagsTable::configure($table);
-    }
-
-    public static function getRelations(): array
-    {
-        return [
-            //
-        ];
     }
 
     public static function getPages(): array
