@@ -1,0 +1,50 @@
+<?php
+
+namespace App\Filament\Resources\WorkTags;
+
+use App\Filament\Resources\WorkTags\Pages\CreateWorkTags;
+use App\Filament\Resources\WorkTags\Pages\EditWorkTags;
+use App\Filament\Resources\WorkTags\Pages\ListWorkTags;
+use App\Filament\Resources\WorkTags\Schemas\WorkTagsForm;
+use App\Filament\Resources\WorkTags\Tables\WorkTagsTable;
+use App\Models\WorkTags;
+use BackedEnum;
+use Filament\Resources\Resource;
+use Filament\Schemas\Schema;
+use Filament\Support\Icons\Heroicon;
+use Filament\Tables\Table;
+
+class WorkTagsResource extends Resource
+{
+    protected static ?string $model = WorkTags::class;
+
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+
+    protected static ?string $recordTitleAttribute = 'yes';
+
+    public static function form(Schema $schema): Schema
+    {
+        return WorkTagsForm::configure($schema);
+    }
+
+    public static function table(Table $table): Table
+    {
+        return WorkTagsTable::configure($table);
+    }
+
+    public static function getRelations(): array
+    {
+        return [
+            //
+        ];
+    }
+
+    public static function getPages(): array
+    {
+        return [
+            'index' => ListWorkTags::route('/'),
+            'create' => CreateWorkTags::route('/create'),
+            'edit' => EditWorkTags::route('/{record}/edit'),
+        ];
+    }
+}

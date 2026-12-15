@@ -3,9 +3,16 @@
 namespace App\Filament\Resources\Tags\Tables;
 
 use Filament\Actions\BulkActionGroup;
+use Filament\Actions\DeleteAction;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
+use Filament\Actions\ForceDeleteAction;
+use Filament\Actions\ForceDeleteBulkAction;
+use Filament\Actions\RestoreAction;
+use Filament\Actions\RestoreBulkAction;
 use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Filters\SelectFilter;
+use Filament\Tables\Filters\TrashedFilter;
 use Filament\Tables\Table;
 
 class TagsTable
@@ -13,37 +20,62 @@ class TagsTable
     public static function configure(Table $table): Table
     {
         return $table
-            ->columns([
-                TextColumn::make('group_code')
-                    ->searchable(),
-                TextColumn::make('name')
-                    ->searchable(),
-                TextColumn::make('sort_order')
-                    ->numeric()
-                    ->sortable(),
-                TextColumn::make('created_at')
-                    ->dateTime()
-                    ->sortable()
-                    ->toggleable(isToggledHiddenByDefault: true),
-                TextColumn::make('updated_at')
-                    ->dateTime()
-                    ->sortable()
-                    ->toggleable(isToggledHiddenByDefault: true),
-                TextColumn::make('deleted_at')
-                    ->dateTime()
-                    ->sortable()
-                    ->toggleable(isToggledHiddenByDefault: true),
-            ])
-            ->filters([
-                //
-            ])
-            ->recordActions([
-                EditAction::make(),
-            ])
-            ->toolbarActions([
-                BulkActionGroup::make([
-                    DeleteBulkAction::make(),
-                ]),
-            ]);
+        ->defaultSort('sort_order', 'asc')
+        ->reorderable('sort_order') // 开启拖拽排序并自动更新 sort_order
+        ->columns([
+            TextColumn::make('group_code')
+                ->label('分组编码')
+                ->badge()
+                ->searchable()
+                ->sortable()
+                ->copyable(),
+
+            TextColumn::make('name')
+                ->label('名称')
+                ->searchable()
+                ->sortable(),
+
+            TextColumn::make('sort_order')
+                ->label('排序')
+                ->numeric()
+                ->sortable(),
+
+            TextColumn::make('created_at')
+                ->label('创建时间')
+                ->dateTime('Y-m-d H:i')
+                ->sortable()
+                ->toggleable(isToggledHiddenByDefault: true),
+
+            TextColumn::make('updated_at')
+                ->label('更新时间')
+                ->dateTime('Y-m-d H:i')
+                ->sortable()
+                ->toggleable(isToggledHiddenByDefault: true),
+
+            TextColumn::make('deleted_at')
+                ->label('删除时间')
+                ->dateTime('Y-m-d H:i')
+                ->sortable()
+                ->toggleable(isToggledHiddenByDefault: true),
+        ])
+        ->filters([
+            // TrashedFilter::make(),
+            // 示例：按 group_code 快捷筛选（若编码固定可枚举）
+            // SelectFilter::make('group_code')->options([...]),
+        ])
+        ->recordActions([
+            EditAction::make(),
+            DeleteAction::make(),
+            RestoreAction::make(),
+            ForceDeleteAction::make(),
+        ])
+        ->toolbarActions([
+            RestoreBulkAction::make(),
+            BulkActionGroup::make([
+                DeleteBulkAction::make(),
+                RestoreBulkAction::make(),
+                ForceDeleteBulkAction::make(),
+            ]),
+        ]);
     }
 }
