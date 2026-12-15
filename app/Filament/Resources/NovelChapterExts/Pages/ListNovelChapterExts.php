@@ -9,11 +9,13 @@ use Filament\Resources\Pages\ListRecords;
 class ListNovelChapterExts extends ListRecords
 {
     protected static string $resource = NovelChapterExtResource::class;
+    protected static ?string $title = '小说章节';
+    protected static ?string $breadcrumb = '列表';
 
     protected function getHeaderActions(): array
     {
         return [
-            CreateAction::make(),
+            CreateAction::make()->label('添加 小说章节'),
         ];
     }
 }

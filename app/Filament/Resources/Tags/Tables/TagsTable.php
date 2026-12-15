@@ -65,7 +65,7 @@ class TagsTable
         ])
         ->recordActions([
             EditAction::make(),
-            DeleteAction::make(),
+            DeleteAction::make()->label('删除'),
             RestoreAction::make(),
             ForceDeleteAction::make(),
         ])

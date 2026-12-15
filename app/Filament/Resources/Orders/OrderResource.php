@@ -21,6 +21,9 @@ class OrderResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '订单';
+    protected static ?string $modelLabel = '订单';
+    protected static ?string $pluralModelLabel = '订单';
+    protected static ?string $breadcrumb = '订单';
     public static function form(Schema $schema): Schema
     {
         return OrderForm::configure($schema);

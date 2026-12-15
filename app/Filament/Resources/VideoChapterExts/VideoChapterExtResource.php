@@ -21,6 +21,9 @@ class VideoChapterExtResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '视频分集';
+    protected static ?string $modelLabel = '视频分集';
+    protected static ?string $pluralModelLabel = '视频分集';
+    protected static ?string $breadcrumb = '视频分集';
 
     public static function form(Schema $schema): Schema
     {

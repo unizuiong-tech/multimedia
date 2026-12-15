@@ -9,11 +9,13 @@ use Filament\Resources\Pages\ListRecords;
 class ListChapterVolumes extends ListRecords
 {
     protected static string $resource = ChapterVolumeResource::class;
+    protected static ?string $title = '分季 / 分卷';
+    protected static ?string $breadcrumb = '列表';
 
     protected function getHeaderActions(): array
     {
         return [
-            CreateAction::make(),
+            CreateAction::make()->label('添加 分季 / 分卷'),
         ];
     }
 }

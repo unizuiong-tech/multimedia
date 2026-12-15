@@ -21,6 +21,9 @@ class ComicChapterExtResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '漫画章节';
+    protected static ?string $modelLabel = '漫画章节';
+    protected static ?string $pluralModelLabel = '漫画章节';
+    protected static ?string $breadcrumb = '漫画章节';
 
     public static function form(Schema $schema): Schema
     {

@@ -8,4 +8,6 @@ use Filament\Resources\Pages\CreateRecord;
 class CreateWork extends CreateRecord
 {
     protected static string $resource = WorkResource::class;
+    protected static ?string $title = '新建作品';
+    protected static ?string $breadcrumb = '新建';
 }

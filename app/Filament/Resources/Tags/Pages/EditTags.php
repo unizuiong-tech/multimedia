@@ -13,11 +13,13 @@ use Illuminate\Validation\ValidationException;
 class EditTags extends EditRecord
 {
     protected static string $resource = TagsResource::class;
+    protected static ?string $title = '编辑标签';
+    protected static ?string $breadcrumb = '编辑';
 
     protected function getHeaderActions(): array
     {
         return [
-            DeleteAction::make(),
+            DeleteAction::make()->label('删除'),
         ];
     }
 

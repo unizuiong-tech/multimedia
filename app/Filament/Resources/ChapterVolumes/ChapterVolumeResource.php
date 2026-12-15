@@ -21,6 +21,9 @@ class ChapterVolumeResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '分季 / 分卷';
+    protected static ?string $modelLabel = '分季 / 分卷';
+    protected static ?string $pluralModelLabel = '分季 / 分卷';
+    protected static ?string $breadcrumb = '分季 / 分卷';
 
     public static function form(Schema $schema): Schema
     {

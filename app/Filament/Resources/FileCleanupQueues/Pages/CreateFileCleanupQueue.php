@@ -8,4 +8,6 @@ use Filament\Resources\Pages\CreateRecord;
 class CreateFileCleanupQueue extends CreateRecord
 {
     protected static string $resource = FileCleanupQueueResource::class;
+    protected static ?string $title = '新建待清理文件';
+    protected static ?string $breadcrumb = '新建';
 }

@@ -21,6 +21,9 @@ class UserFavoriteResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $navigationLabel = '用户收藏';
+    protected static ?string $modelLabel = '收藏';
+    protected static ?string $pluralModelLabel = '用户收藏';
+    protected static ?string $breadcrumb = '用户收藏';
 
     public static function form(Schema $schema): Schema
     {

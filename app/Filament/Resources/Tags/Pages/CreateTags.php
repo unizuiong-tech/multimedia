@@ -12,6 +12,8 @@ use Illuminate\Database\UniqueConstraintViolationException;
 class CreateTags extends CreateRecord
 {
     protected static string $resource = TagsResource::class;
+    protected static ?string $title = '新建标签';
+    protected static ?string $breadcrumb = '新建';
 
     protected function mutateFormDataBeforeCreate(array $data): array
     {
