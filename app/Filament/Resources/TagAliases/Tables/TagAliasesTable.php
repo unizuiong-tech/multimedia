@@ -22,9 +22,9 @@ class TagAliasesTable
                 TextColumn::make('alias_name')
                     ->label('同义词/别名')
                     ->searchable(),
-                TextColumn::make('canonical_tag_id')
+                TextColumn::make('canonicalTag.name')
                     ->label('归并到的标准主标签')
-                    ->numeric()
+                    ->searchable()
                     ->sortable(),
                 TextColumn::make('created_at')
                     ->label('创建时间')

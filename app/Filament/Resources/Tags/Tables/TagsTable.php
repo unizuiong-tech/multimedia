@@ -23,6 +23,11 @@ class TagsTable
         ->defaultSort('sort_order', 'asc')
         ->reorderable('sort_order') // 开启拖拽排序并自动更新 sort_order
         ->columns([
+            TextColumn::make('id')
+                ->label('ID')
+                ->searchable()
+                ->sortable(),
+                
             TextColumn::make('group_code')
                 ->label('分组编码')
                 ->badge()

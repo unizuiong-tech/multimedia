@@ -20,6 +20,7 @@ class TagsForm
                     ->default('general'),
                 TextInput::make('name')
                     ->label('标准标签名称')
+                    ->required()
                     ->unique(
                         ignoreRecord: true,
                         // 如果 uk_group_name 是联合唯一索引，把下面的 'group' 替换成实际分组字段名；单列唯一可删掉 modifyRuleUsing

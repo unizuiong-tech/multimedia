@@ -21,6 +21,7 @@ class WorkTagsResource extends Resource
 
     protected static ?string $navigationLabel = '作品标签关联';
     protected static string|\UnitEnum|null $navigationGroup = '标签管理';
+    protected static ?int $navigationSort = 3;
     protected static ?string $modelLabel = '作品标签';
     protected static ?string $pluralModelLabel = '作品标签关联';
     protected static ?string $breadcrumb = '作品标签关联';

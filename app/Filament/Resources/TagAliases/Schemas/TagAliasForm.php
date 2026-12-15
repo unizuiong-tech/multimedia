@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\TagAliases\Schemas;
 
+use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Schema;
 
@@ -18,10 +19,12 @@ class TagAliasForm
                 TextInput::make('alias_name')
                     ->label('同义词/别名')
                     ->required(),
-                TextInput::make('canonical_tag_id')
+                Select::make('canonical_tag_id')
                     ->label('归并到的标准主标签')
-                    ->required()
-                    ->numeric(),
+                    ->relationship('canonicalTag', 'name')
+                    ->searchable()
+                    ->preload()
+                    ->required(),
             ]);
     }
 }

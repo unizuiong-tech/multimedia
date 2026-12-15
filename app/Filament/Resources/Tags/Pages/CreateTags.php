@@ -15,6 +15,11 @@ class CreateTags extends CreateRecord
     protected static ?string $title = '新建标签';
     protected static ?string $breadcrumb = '新建';
 
+    protected function getRedirectUrl(): string
+    {
+        return static::getResource()::getUrl('index');
+    }
+    
     protected function mutateFormDataBeforeCreate(array $data): array
     {
         $exists = Tags::withTrashed()

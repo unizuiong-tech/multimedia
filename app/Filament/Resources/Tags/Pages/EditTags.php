@@ -23,7 +23,10 @@ class EditTags extends EditRecord
         ];
     }
 
-    
+    protected function getRedirectUrl(): string
+    {
+        return static::getResource()::getUrl('index');
+    }
 
     protected function mutateFormDataBeforeSave(array $data): array
     {
